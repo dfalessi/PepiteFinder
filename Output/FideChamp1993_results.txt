@@ -1,0 +1,269 @@
+Source: FideChamp1993.pgn
+Targets: [60.0, 75.0, 90.0] (+/- 2.5%)
+--------------------------------------------------
+
+[Game #6 | Hit: 75.0% | 75.1%]
+Status: Stable (Avg: 76.7%, StdDev: 2.0)
+WDL: 503-497-0
+FEN: rn2k2r/pp1b1ppp/4pn2/qN4B1/2B1P3/2P5/P4PPP/R2QK2R w KQkq - 3 11
+History: d2d4 g8f6 c2c4 e7e6 g1f3 d7d5 b1c3 d5c4 e2e4 f8b4 c1g5 c7c5 f1c4 c5d4 f3d4 b4c3 b2c3 d8a5 d4b5 c8d7
+------------------------------
+
+[Game #2 | Hit: 60.0% | 58.1%]
+Status: Stable (Avg: 54.6%, StdDev: 1.0)
+WDL: 161-839-0
+FEN: 2rq1rk1/p2nbppp/b1p1p3/1pP5/3Pp3/1PB3P1/P2N1PBP/R2QR1K1 b - - 0 15
+History: d2d4 g8f6 c2c4 e7e6 g1f3 b7b6 g2g3 c8a6 b2b3 f8b4 c1d2 b4e7 f1g2 c7c6 d2c3 d7d5 f3e5 f6d7 e5d7 b8d7 b1d2 e8g8 e1g1 a8c8 e2e4 b6b5 f1e1 d5e4 c4c5
+------------------------------
+
+[Game #2 | Hit: 90.0% | 88.3%]
+Status: Stable (Avg: 90.7%, StdDev: 4.5)
+WDL: 766-234-0
+FEN: 2rq1rk1/p2nb1pp/b1p1p3/1pP2p2/3Pp3/1PB2PP1/P2N2BP/R2QR1K1 b - - 0 16
+History: d2d4 g8f6 c2c4 e7e6 g1f3 b7b6 g2g3 c8a6 b2b3 f8b4 c1d2 b4e7 f1g2 c7c6 d2c3 d7d5 f3e5 f6d7 e5d7 b8d7 b1d2 e8g8 e1g1 a8c8 e2e4 b6b5 f1e1 d5e4 c4c5 f7f5 f2f3
+------------------------------
+
+[Game #2 | Hit: 90.0% | 91.0%]
+Status: Stable (Avg: 93.5%, StdDev: 1.8)
+WDL: 819-181-0
+FEN: 2rq1rk1/p3b1pp/b1p5/2P5/3BQ3/1P3NP1/P5BP/R5K1 b - - 0 23
+History: d2d4 g8f6 c2c4 e7e6 g1f3 b7b6 g2g3 c8a6 b2b3 f8b4 c1d2 b4e7 f1g2 c7c6 d2c3 d7d5 f3e5 f6d7 e5d7 b8d7 b1d2 e8g8 e1g1 a8c8 e2e4 b6b5 f1e1 d5e4 c4c5 f7f5 f2f3 b5b4 c3b4 d7e5 b4c3 e5d3 f3e4 d3e1 d1e1 e6e5 d2f3 e5d4 c3d4 f5e4 e1e4
+------------------------------
+
+[Game #3 | Hit: 60.0% | 57.8%]
+Status: Stable (Avg: 60.5%, StdDev: 3.6)
+WDL: 155-845-0
+FEN: 2r2rk1/pp1n1pp1/7p/3p4/Pq6/R5B1/1PP1QPPP/2KR4 w - - 0 24
+History: e2e4 c7c6 d2d4 d7d5 b1d2 d5e4 d2e4 b8d7 f1c4 g8f6 e4g5 e7e6 d1e2 d7b6 c4d3 h7h6 g5f3 c6c5 d4c5 f8c5 f3e5 b6d7 g1f3 d8c7 c1f4 c5b4 f3d2 b4d2 e1d2 e8g8 h1d1 c7b6 d2c1 f6d5 f4g3 d7c5 d3c4 c8d7 e5d7 c5d7 a2a4 a8c8 a1a3 b6b4 c4d5 e6d5
+------------------------------
+
+[Game #3 | Hit: 60.0% | 60.8%]
+Status: Stable (Avg: 56.8%, StdDev: 2.0)
+WDL: 216-784-0
+FEN: 8/3nkp2/1p1r3p/1R4p1/2P1p3/1P2B1PP/2K2P2/8 w - - 0 42
+History: e2e4 c7c6 d2d4 d7d5 b1d2 d5e4 d2e4 b8d7 f1c4 g8f6 e4g5 e7e6 d1e2 d7b6 c4d3 h7h6 g5f3 c6c5 d4c5 f8c5 f3e5 b6d7 g1f3 d8c7 c1f4 c5b4 f3d2 b4d2 e1d2 e8g8 h1d1 c7b6 d2c1 f6d5 f4g3 d7c5 d3c4 c8d7 e5d7 c5d7 a2a4 a8c8 a1a3 b6b4 c4d5 e6d5 e2b5 b4e4 b5d3 d7f6 d3e4 d5e4 a3b3 b7b6 b3b5 c8c6 d1d6 c6d6 g3d6 f8c8 h2h3 c8c6 d6f4 f6d7 f4e3 g8f8 b5b4 d7f6 b2b3 c6e6 b4b5 f8e7 a4a5 f6d7 a5b6 a7b6 c2c4 e6g6 g2g3 g6d6 c1c2 g7g5
+------------------------------
+
+[Game #5 | Hit: 60.0% | 59.1%]
+Status: Stable (Avg: 58.4%, StdDev: 0.6)
+WDL: 184-814-2
+FEN: 1r1q1rk1/bpp2pp1/p1npbn1p/4p3/1PP5/P1NP1NPP/1B2PPBK/R2Q1R2 w - - 3 13
+History: c2c4 e7e5 b1c3 g8f6 g1f3 b8c6 g2g3 f8c5 f1g2 e8g8 e1g1 d7d6 d2d3 h7h6 a2a3 a7a6 b2b4 c5a7 c1b2 c8g4 h2h3 g4e6 g1h2 a8b8
+------------------------------
+
+[Game #5 | Hit: 60.0% | 57.9%]
+Status: Stable (Avg: 61.6%, StdDev: 0.7)
+WDL: 159-839-2
+FEN: 1r3rk1/bppq1pp1/p1npbn1p/4p3/1PP5/P1NP2PP/1B1NPPBK/R2Q1R2 w - - 5 14
+History: c2c4 e7e5 b1c3 g8f6 g1f3 b8c6 g2g3 f8c5 f1g2 e8g8 e1g1 d7d6 d2d3 h7h6 a2a3 a7a6 b2b4 c5a7 c1b2 c8g4 h2h3 g4e6 g1h2 a8b8 f3d2 d8d7
+------------------------------
+
+[Game #5 | Hit: 75.0% | 75.4%]
+Status: Stable (Avg: 73.0%, StdDev: 1.0)
+WDL: 508-492-0
+FEN: 1r2nr2/bppbNppk/p2pn2p/4p3/1PP5/P2PP1PP/1B1N1PBK/R4R2 w - - 3 19
+History: c2c4 e7e5 b1c3 g8f6 g1f3 b8c6 g2g3 f8c5 f1g2 e8g8 e1g1 d7d6 d2d3 h7h6 a2a3 a7a6 b2b4 c5a7 c1b2 c8g4 h2h3 g4e6 g1h2 a8b8 f3d2 d8d7 c3d5 f6e8 d1a4 c6d4 a4d7 e6d7 e2e3 d4e6 d5e7 g8h7
+------------------------------
+
+[Game #5 | Hit: 60.0% | 59.9%]
+Status: Stable (Avg: 62.1%, StdDev: 0.3)
+WDL: 197-803-0
+FEN: 1r2r2k/bpp1Np2/p3np1p/2p2B2/bPN5/P2PP1PP/5P1K/R4R2 w - - 0 25
+History: c2c4 e7e5 b1c3 g8f6 g1f3 b8c6 g2g3 f8c5 f1g2 e8g8 e1g1 d7d6 d2d3 h7h6 a2a3 a7a6 b2b4 c5a7 c1b2 c8g4 h2h3 g4e6 g1h2 a8b8 f3d2 d8d7 c3d5 f6e8 d1a4 c6d4 a4d7 e6d7 e2e3 d4e6 d5e7 g8h7 c4c5 d6c5 d2c4 d7a4 g2e4 h7h8 b2e5 e8f6 e4f5 f8e8 e5f6 g7f6
+------------------------------
+
+[Game #5 | Hit: 60.0% | 62.5%]
+Status: Stable (Avg: 68.6%, StdDev: 3.2)
+WDL: 250-750-0
+FEN: 1r2r3/1pp2pk1/p3np1p/2bN1B2/b1N5/P2PP1PP/5P1K/R4R2 w - - 0 27
+History: c2c4 e7e5 b1c3 g8f6 g1f3 b8c6 g2g3 f8c5 f1g2 e8g8 e1g1 d7d6 d2d3 h7h6 a2a3 a7a6 b2b4 c5a7 c1b2 c8g4 h2h3 g4e6 g1h2 a8b8 f3d2 d8d7 c3d5 f6e8 d1a4 c6d4 a4d7 e6d7 e2e3 d4e6 d5e7 g8h7 c4c5 d6c5 d2c4 d7a4 g2e4 h7h8 b2e5 e8f6 e4f5 f8e8 e5f6 g7f6 e7d5 h8g7 b4c5 a7c5
+------------------------------
+
+[Game #5 | Hit: 75.0% | 75.5%]
+Status: Stable (Avg: 68.0%, StdDev: 3.8)
+WDL: 510-490-0
+FEN: 1r2rb2/1pp2pk1/p3np1p/3N1B2/b1N5/P2PP1PP/5P1K/R1R5 w - - 2 28
+History: c2c4 e7e5 b1c3 g8f6 g1f3 b8c6 g2g3 f8c5 f1g2 e8g8 e1g1 d7d6 d2d3 h7h6 a2a3 a7a6 b2b4 c5a7 c1b2 c8g4 h2h3 g4e6 g1h2 a8b8 f3d2 d8d7 c3d5 f6e8 d1a4 c6d4 a4d7 e6d7 e2e3 d4e6 d5e7 g8h7 c4c5 d6c5 d2c4 d7a4 g2e4 h7h8 b2e5 e8f6 e4f5 f8e8 e5f6 g7f6 e7d5 h8g7 b4c5 a7c5 f1c1 c5f8
+------------------------------
+
+[Game #9 | Hit: 75.0% | 76.6%]
+Status: Stable (Avg: 83.9%, StdDev: 2.7)
+WDL: 532-468-0
+FEN: 1k3r1r/pppbqpb1/2n1p3/3pP1pp/PP1P4/N1PB1N2/4QPPP/R4RK1 b - - 4 16
+History: g1f3 g8f6 d2d4 e7e6 c1g5 h7h6 g5f6 d8f6 e2e4 d7d6 b1c3 g7g5 e4e5 f6e7 f1b5 c8d7 e1g1 d6d5 b5d3 b8c6 c3b5 e8c8 c2c3 h6h5 a2a4 c8b8 b2b4 f8g7 b5a3 d8f8 d1e2
+------------------------------
+
+[Game #9 | Hit: 90.0% | 90.0%]
+Status: Stable (Avg: 85.8%, StdDev: 3.6)
+WDL: 800-200-0
+FEN: 1k3r1r/pppbq1b1/2n1pP2/3p3p/PP1P2p1/N1PB4/3NQPPP/R4RK1 b - - 0 18
+History: g1f3 g8f6 d2d4 e7e6 c1g5 h7h6 g5f6 d8f6 e2e4 d7d6 b1c3 g7g5 e4e5 f6e7 f1b5 c8d7 e1g1 d6d5 b5d3 b8c6 c3b5 e8c8 c2c3 h6h5 a2a4 c8b8 b2b4 f8g7 b5a3 d8f8 d1e2 g5g4 f3d2 f7f6 e5f6
+------------------------------
+
+[Game #9 | Hit: 90.0% | 90.0%]
+Status: Stable (Avg: 90.1%, StdDev: 1.2)
+WDL: 801-199-0
+FEN: 1k3r2/1ppb2q1/p2bp2r/nP1p1P1p/P2P4/2PBN1pP/3NQ1P1/4RRK1 w - - 0 26
+History: g1f3 g8f6 d2d4 e7e6 c1g5 h7h6 g5f6 d8f6 e2e4 d7d6 b1c3 g7g5 e4e5 f6e7 f1b5 c8d7 e1g1 d6d5 b5d3 b8c6 c3b5 e8c8 c2c3 h6h5 a2a4 c8b8 b2b4 f8g7 b5a3 d8f8 d1e2 g5g4 f3d2 f7f6 e5f6 g7f6 b4b5 c6a5 f2f4 e7g7 a3c2 f6e7 c2e3 g4g3 h2h3 e7d6 f4f5 h8h6 a1e1 a7a6
+------------------------------
+
+[Game #9 | Hit: 60.0% | 59.2%]
+Status: Stable (Avg: 65.4%, StdDev: 0.9)
+WDL: 183-817-0
+FEN: 1k6/8/bp5r/3p2N1/2nP3p/2PB2pP/6P1/5RK1 b - - 1 45
+History: g1f3 g8f6 d2d4 e7e6 c1g5 h7h6 g5f6 d8f6 e2e4 d7d6 b1c3 g7g5 e4e5 f6e7 f1b5 c8d7 e1g1 d6d5 b5d3 b8c6 c3b5 e8c8 c2c3 h6h5 a2a4 c8b8 b2b4 f8g7 b5a3 d8f8 d1e2 g5g4 f3d2 f7f6 e5f6 g7f6 b4b5 c6a5 f2f4 e7g7 a3c2 f6e7 c2e3 g4g3 h2h3 e7d6 f4f5 h8h6 a1e1 a7a6 d2f3 f8e8 e2d2 e8d8 b5a6 b7b6 f3e5 d7c8 f5e6 h6e6 e3f5 g7g8 f5h6 g8g7 h6f5 g7g8 f5h6 g8g7 h6f7 d8f8 f7d6 e6d6 f1f8 g7f8 e1f1 d6f6 d2e3 h5h4 e5f3 a5c4 e3g5 c8a6 a4a5 f8h6 g5h6 f6h6 a5b6 c7b6 f3g5
+------------------------------
+
+[Game #12 | Hit: 60.0% | 61.0%]
+Status: Stable (Avg: 59.9%, StdDev: 1.9)
+WDL: 220-779-1
+FEN: r2q1rk1/pp1b2bp/1nn1ppp1/3p4/3P1P2/1PNNB1P1/P3P1BP/R2Q1RK1 w - - 1 14
+History: d2d4 g8f6 c2c4 g7g6 g1f3 f8g7 g2g3 c7c6 f1g2 d7d5 c4d5 c6d5 b1c3 e8g8 f3e5 e7e6 e1g1 f6d7 f2f4 b8c6 c1e3 f7f6 e5d3 d7b6 b2b3 c8d7
+------------------------------
+
+[Game #12 | Hit: 75.0% | 74.0%]
+Status: Stable (Avg: 76.5%, StdDev: 2.6)
+WDL: 480-520-0
+FEN: 3r1r1k/pp4bp/2b1p1p1/3p1pP1/1q1PnP2/1PN1P3/P1R1QBBP/2R3K1 w - - 2 25
+History: d2d4 g8f6 c2c4 g7g6 g1f3 f8g7 g2g3 c7c6 f1g2 d7d5 c4d5 c6d5 b1c3 e8g8 f3e5 e7e6 e1g1 f6d7 f2f4 b8c6 c1e3 f7f6 e5d3 d7b6 b2b3 c8d7 e3f2 d8e7 a1c1 a8d8 c1c2 d7e8 c2d2 b6c8 e2e3 c8d6 g3g4 g8h8 d1e2 f6f5 g4g5 d6e4 d2c2 c6b4 d3b4 e7b4 f1c1 e8c6
+------------------------------
+
+[Game #12 | Hit: 90.0% | 91.4%]
+Status: Stable (Avg: 86.9%, StdDev: 4.0)
+WDL: 828-172-0
+FEN: 2r2r1k/pp2q1bp/2b1p1p1/5pP1/3PpP2/1P2P3/P1R1Q2P/2R1BBK1 w - - 2 28
+History: d2d4 g8f6 c2c4 g7g6 g1f3 f8g7 g2g3 c7c6 f1g2 d7d5 c4d5 c6d5 b1c3 e8g8 f3e5 e7e6 e1g1 f6d7 f2f4 b8c6 c1e3 f7f6 e5d3 d7b6 b2b3 c8d7 e3f2 d8e7 a1c1 a8d8 c1c2 d7e8 c2d2 b6c8 e2e3 c8d6 g3g4 g8h8 d1e2 f6f5 g4g5 d6e4 d2c2 c6b4 d3b4 e7b4 f1c1 e8c6 f2e1 b4e7 c3e4 d5e4 g2f1 d8c8
+------------------------------
+
+[Game #12 | Hit: 90.0% | 88.5%]
+Status: Stable (Avg: 85.6%, StdDev: 0.8)
+WDL: 770-230-0
+FEN: 2r2r1k/pp1q2b1/2b1p1p1/5pPp/3PpP1P/1P2P3/P1RQ4/2R1BBK1 w - - 2 30
+History: d2d4 g8f6 c2c4 g7g6 g1f3 f8g7 g2g3 c7c6 f1g2 d7d5 c4d5 c6d5 b1c3 e8g8 f3e5 e7e6 e1g1 f6d7 f2f4 b8c6 c1e3 f7f6 e5d3 d7b6 b2b3 c8d7 e3f2 d8e7 a1c1 a8d8 c1c2 d7e8 c2d2 b6c8 e2e3 c8d6 g3g4 g8h8 d1e2 f6f5 g4g5 d6e4 d2c2 c6b4 d3b4 e7b4 f1c1 e8c6 f2e1 b4e7 c3e4 d5e4 g2f1 d8c8 h2h4 h7h5 e2d2 e7d7
+------------------------------
+
+[Game #12 | Hit: 60.0% | 62.5%]
+Status: Stable (Avg: 62.7%, StdDev: 2.7)
+WDL: 249-751-0
+FEN: 2q4k/1p4b1/pB2p1p1/Q2b1pPp/3PpP1P/1P2P3/P7/5BK1 w - - 0 36
+History: d2d4 g8f6 c2c4 g7g6 g1f3 f8g7 g2g3 c7c6 f1g2 d7d5 c4d5 c6d5 b1c3 e8g8 f3e5 e7e6 e1g1 f6d7 f2f4 b8c6 c1e3 f7f6 e5d3 d7b6 b2b3 c8d7 e3f2 d8e7 a1c1 a8d8 c1c2 d7e8 c2d2 b6c8 e2e3 c8d6 g3g4 g8h8 d1e2 f6f5 g4g5 d6e4 d2c2 c6b4 d3b4 e7b4 f1c1 e8c6 f2e1 b4e7 c3e4 d5e4 g2f1 d8c8 h2h4 h7h5 e2d2 e7d7 d2a5 a7a6 e1b4 f8e8 b4c5 c6d5 c5b6 c8c2 c1c2 e8c8 c2c8 d7c8
+------------------------------
+
+[Game #15 | Hit: 90.0% | 91.0%]
+Status: Stable (Avg: 91.2%, StdDev: 1.9)
+WDL: 820-180-0
+FEN: r1bq1rk1/p2p1p2/2n1pn1p/2p3p1/2P5/P1Q1P1BN/1P3PPP/R3KB1R b KQ - 1 12
+History: d2d4 g8f6 c2c4 e7e6 b1c3 f8b4 d1c2 e8g8 a2a3 b4c3 c2c3 b7b6 c1g5 c7c5 d4c5 b6c5 e2e3 b8c6 g1h3 h7h6 g5h4 g7g5 h4g3
+------------------------------
+
+[Game #14 | Hit: 60.0% | 60.5%]
+Status: Stable (Avg: 54.9%, StdDev: 2.4)
+WDL: 209-791-0
+FEN: 6k1/1pr2p2/1R2b2p/p5p1/1R3p1P/P4P2/6P1/6K1 w - - 0 34
+History: d2d4 g8f6 c2c4 e7e6 g1f3 d7d5 b1c3 d5c4 e2e4 f8b4 c1g5 c7c5 f1c4 c5d4 f3d4 b4c3 b2c3 d8a5 d4b5 f6e4 g5f4 e8g8 e1g1 b8d7 b5c7 e6e5 c7a8 e5f4 c4d5 d7f6 d5e4 f6e4 f2f3 e4c3 d1d6 c3d5 f1c1 c8e6 a8c7 d5c7 d6c7 a5c7 c1c7 e6d5 c7c5 d5e6 c5c7 e6d5 c7c5 d5e6 c5a5 a7a6 a1b1 f8c8 h2h4 c8c7 b1b4 e6c4 a5a4 c4e6 b4b6 h7h6 a2a3 g7g5 a4b4 a6a5
+------------------------------
+
+[Game #18 | Hit: 60.0% | 57.9%]
+Status: Stable (Avg: 59.6%, StdDev: 0.7)
+WDL: 159-839-2
+FEN: rnbqk2r/ppppppbp/5np1/8/2PP4/2N5/PP2PPPP/R1BQKBNR w KQkq - 2 4
+History: d2d4 g8f6 c2c4 g7g6 b1c3 f8g7
+------------------------------
+
+[Game #18 | Hit: 60.0% | 58.6%]
+Status: Stable (Avg: 58.8%, StdDev: 0.2)
+WDL: 174-824-2
+FEN: rnbqk2r/ppp1ppbp/3p1np1/8/2PPP3/2N5/PP3PPP/R1BQKBNR w KQkq - 0 5
+History: d2d4 g8f6 c2c4 g7g6 b1c3 f8g7 e2e4 d7d6
+------------------------------
+
+[Game #18 | Hit: 60.0% | 60.0%]
+Status: Stable (Avg: 60.1%, StdDev: 0.7)
+WDL: 201-797-2
+FEN: r1bq1rk1/pp1nppbp/3p1np1/2p5/2PPP3/2N1BP2/PP1Q2PP/R3KBNR w KQ - 0 8
+History: d2d4 g8f6 c2c4 g7g6 b1c3 f8g7 e2e4 d7d6 f2f3 e8g8 c1e3 b8d7 d1d2 c7c5
+------------------------------
+
+[Game #17 | Hit: 60.0% | 57.6%]
+Status: Stable (Avg: 58.2%, StdDev: 0.4)
+WDL: 153-846-1
+FEN: r2qkbnr/pp4p1/2n1p1p1/2ppP2p/3P2PP/2N5/PPP2P2/R1BQKB1R w KQkq - 0 10
+History: e2e4 c7c6 d2d4 d7d5 e4e5 c8f5 b1c3 e7e6 g2g4 f5g6 g1e2 c6c5 h2h4 h7h5 e2f4 b8c6 f4g6 f7g6
+------------------------------
+
+[Game #17 | Hit: 75.0% | 73.9%]
+Status: Stable (Avg: 64.9%, StdDev: 0.3)
+WDL: 477-523-0
+FEN: r2qkb1r/pp4p1/2n1p1p1/3pn2p/3p1NPP/7B/PPP1QP2/R1B1K2R w KQkq - 2 14
+History: e2e4 c7c6 d2d4 d7d5 e4e5 c8f5 b1c3 e7e6 g2g4 f5g6 g1e2 c6c5 h2h4 h7h5 e2f4 b8c6 f4g6 f7g6 c3e2 g8e7 e2f4 c5d4 f1h3 c6e5 d1e2 e7c6
+------------------------------
+
+[Game #17 | Hit: 60.0% | 61.5%]
+Status: Stable (Avg: 66.0%, StdDev: 1.9)
+WDL: 230-770-0
+FEN: r3k2r/pp4p1/2nbN1p1/q2pn3/3p2BP/8/PPP1QP2/R1B2K1R w kq - 1 17
+History: e2e4 c7c6 d2d4 d7d5 e4e5 c8f5 b1c3 e7e6 g2g4 f5g6 g1e2 c6c5 h2h4 h7h5 e2f4 b8c6 f4g6 f7g6 c3e2 g8e7 e2f4 c5d4 f1h3 c6e5 d1e2 e7c6 f4e6 d8a5 e1f1 h5g4 h3g4 f8d6
+------------------------------
+
+[Game #17 | Hit: 90.0% | 90.9%]
+Status: Stable (Avg: 90.2%, StdDev: 2.5)
+WDL: 818-182-0
+FEN: r6r/pp1kb1p1/6p1/4n1N1/2p4P/4B3/PPP2PK1/R6R w - - 4 24
+History: e2e4 c7c6 d2d4 d7d5 e4e5 c8f5 b1c3 e7e6 g2g4 f5g6 g1e2 c6c5 h2h4 h7h5 e2f4 b8c6 f4g6 f7g6 c3e2 g8e7 e2f4 c5d4 f1h3 c6e5 d1e2 e7c6 f4e6 d8a5 e1f1 h5g4 h3g4 f8d6 f1g2 a5a6 e2d1 e5g4 d1g4 c6e5 g4d4 a6c4 d4c4 d5c4 c1e3 e8d7 e6g5 d6e7
+------------------------------
+
+[Game #17 | Hit: 90.0% | 88.5%]
+Status: Stable (Avg: 87.6%, StdDev: 3.0)
+WDL: 770-230-0
+FEN: r6r/pp4p1/2k2bp1/4n3/2p4P/4BN2/PPP2PK1/3R3R w - - 12 28
+History: e2e4 c7c6 d2d4 d7d5 e4e5 c8f5 b1c3 e7e6 g2g4 f5g6 g1e2 c6c5 h2h4 h7h5 e2f4 b8c6 f4g6 f7g6 c3e2 g8e7 e2f4 c5d4 f1h3 c6e5 d1e2 e7c6 f4e6 d8a5 e1f1 h5g4 h3g4 f8d6 f1g2 a5a6 e2d1 e5g4 d1g4 c6e5 g4d4 a6c4 d4c4 d5c4 c1e3 e8d7 e6g5 d6e7 a1d1 d7c6 g5e6 e7f6 e6d4 c6b6 d4f3 b6c6
+------------------------------
+
+[Game #19 | Hit: 60.0% | 61.7%]
+Status: Stable (Avg: 55.4%, StdDev: 2.0)
+WDL: 233-767-0
+FEN: 8/p2rbkpp/1p2pp2/n7/P2PPPP1/3NB3/4K2P/2R5 w - - 1 30
+History: c2c4 g8f6 d2d4 e7e6 g1f3 b7b6 a2a3 c8b7 b1c3 d7d5 c4d5 f6d5 d1c2 d5c3 b2c3 b8d7 e2e4 c7c5 c1f4 c5d4 c3d4 a8c8 c2b3 f8e7 f1d3 d7f6 b3b5 d8d7 f3e5 d7b5 d3b5 e8f8 f2f3 f6e8 b5d7 c8d8 d7c6 b7c8 f4e3 f7f6 e5d3 c8d7 c6d7 d8d7 e1e2 f8f7 h1c1 e8d6 a3a4 h8c8 c1c8 d6c8 a1c1 c8d6 g2g4 d6b7 f3f4 b7a5
+------------------------------
+
+[Game #20 | Hit: 60.0% | 59.0%]
+Status: Stable (Avg: 54.8%, StdDev: 0.7)
+WDL: 179-821-0
+FEN: 4r1k1/p1qp1p1p/bpr1p1p1/8/2P1Q3/PP1BPP2/6PP/3RK2R b K - 0 19
+History: g1f3 c7c5 c2c4 b8c6 b1c3 g8f6 d2d4 c5d4 f3d4 e7e6 a2a3 c6d4 d1d4 b7b6 c1f4 f8c5 d4d2 e8g8 a1d1 c8b7 f4d6 c5d6 d2d6 a8c8 e2e3 f8e8 f2f3 c8c6 d6d4 b7a6 c3e4 f6e4 d4e4 d8c7 f1d3 g7g6 b2b3
+------------------------------
+
+[Game #16 | Hit: 60.0% | 58.8%]
+Status: Stable (Avg: 60.0%, StdDev: 1.0)
+WDL: 178-820-2
+FEN: rnbqk2r/ppppppbp/5np1/8/2PP4/2N5/PP2PPPP/R1BQKBNR w KQkq - 2 4
+History: d2d4 g8f6 c2c4 g7g6 b1c3 f8g7
+------------------------------
+
+[Game #16 | Hit: 60.0% | 60.2%]
+Status: Stable (Avg: 59.5%, StdDev: 0.7)
+WDL: 205-793-2
+FEN: rnbqk2r/ppp1ppbp/3p1np1/8/2PPP3/2N5/PP3PPP/R1BQKBNR w KQkq - 0 5
+History: d2d4 g8f6 c2c4 g7g6 b1c3 f8g7 e2e4 d7d6
+------------------------------
+
+[Game #16 | Hit: 60.0% | 61.3%]
+Status: Stable (Avg: 61.4%, StdDev: 0.8)
+WDL: 227-771-2
+FEN: r1bq1rk1/pppnppbp/3p1np1/8/2PPP3/2N1BP2/PP4PP/R2QKBNR w KQ - 3 7
+History: d2d4 g8f6 c2c4 g7g6 b1c3 f8g7 e2e4 d7d6 f2f3 e8g8 c1e3 b8d7
+------------------------------
+
+[Game #16 | Hit: 60.0% | 60.6%]
+Status: Stable (Avg: 61.0%, StdDev: 1.1)
+WDL: 214-784-2
+FEN: r1bq1rk1/pp1nppbp/3p1np1/2p5/2PPP3/2N1BP2/PP1Q2PP/R3KBNR w KQ - 0 8
+History: d2d4 g8f6 c2c4 g7g6 b1c3 f8g7 e2e4 d7d6 f2f3 e8g8 c1e3 b8d7 d1d2 c7c5
+------------------------------
+
+[Game #16 | Hit: 75.0% | 72.8%]
+Status: Stable (Avg: 68.4%, StdDev: 1.7)
+WDL: 456-544-0
+FEN: r1b2rk1/1p2ppbp/p2p1np1/q1n5/2P1P3/2N1BP2/PP1Q1NPP/R3KB1R w KQ - 0 11
+History: d2d4 g8f6 c2c4 g7g6 b1c3 f8g7 e2e4 d7d6 f2f3 e8g8 c1e3 b8d7 d1d2 c7c5 g1h3 d8a5 h3f2 a7a6 d4c5 d7c5
+------------------------------
