@@ -101,7 +101,9 @@ def analyze_game_worker(task_data):
     for attempt in range(max_retries):
         try:
             with chess.engine.SimpleEngine.popen_uci(engine_path) as engine:
-                engine.configure(engine_options)
+                # Filtra le opzioni: invia solo quelle supportate dal motore corrente
+                safe_options = {k: v for k, v in engine_options.items() if k in engine.options}
+                engine.configure(safe_options)
                 
                 positions = []
                 
